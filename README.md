@@ -7,6 +7,12 @@ O SparkEdge é uma plataforma baseada de automação para monitoramento com node
 - **Controle Total**: Você define o que fazer com os dados de monitoramento que foram coletados.
 - **Serviço local**: Permite rodar em sistemas mais criticos tendo flexibilidade em conseguir armazenar dados e enviar quando houver conexão.
 
+# IMPORTANTE!!!
+Essa versão será descontinuada em breve para migrar para a versão em GO.
+Visite [SparkEdgeGo](https://github.com/kelwSagashi/SparkEdgeGo).
+
+Essa migração está sendo feita por requisitos que a implementação em typescript não conseguiria atender principalmente em plataformas IoT como Raspberry e outros sistemas operacionais, retirando assim a dependencia do uso de Node para rodar o SparkEdge e criando binarios para execução multiplataforma.
+
 # Como rodar (Versão desenvolvimento)
 Primeiro você deve instalar o pnpm e depois instalar todas as dependencias com 
 ```bash
